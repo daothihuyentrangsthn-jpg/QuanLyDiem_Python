@@ -17,16 +17,20 @@
 - `LICENSE`: Giấy phép mã nguồn mở
 - `README.md`: Tài liệu hướng dẫn dự án
 
-## Hướng dẫn chạy chương trình và chạy kiểm thử
-
-Chạy chương trình chính từ thư mục gốc dự án:
-
-```bash
-python3 src/main.py
-## Hướng dẫn chạy chương trình
+## Hướng dẫn chạy chương trình và chạy kiểm 
 Chạy lệnh sau tại thư mục gốc dự án:
 python3 src/main.py
 
 ## Chạy kiểm thử
 python3 -m unittest discover -s tests
 
+## Mô tả định dạng dữ liệu đầu vào và ví dụ kết quả
+
+- Định dạng dữ liệu đầu vào (data/): Các tệp dữ liệu văn bản/CSV chứa thông tin sinh viên và điểm thành phần/môn học theo cấu trúc dữ liệu mẫu trong thư mục data/.
+- Ví dụ kết quả (result/): Sau khi chạy python3 src/main.py, chương trình tính toán điểm/xếp loại và xuất tệp kết quả ra thư mục result/ (ví dụ danh sách sinh viên kèm điểm trung bình/tổng kết và kết quả đạt/không đạt).
+
+## Thông tin tác giả
+
+- Họ tên: Dao Thi Huyen Trang 
+- Mã sinh viên: 2400611
+- Lớp: K4818 CNTT1
