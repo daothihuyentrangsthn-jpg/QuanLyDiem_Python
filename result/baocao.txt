@@ -1,0 +1,13 @@
+-------------------------------------------------------------------------------------
+Nguyen An      8.0       7.5       7.75      Kha
+Tran Binh      9.0       8.5       8.75      Gioi
+Le Chi         6.5       7.0       6.75      Kha
+Pham Dung      5.0       6.0       5.50      Trung binh
+Hoang Ha       8.5       9.0       8.75      Gioi
+
+Tong so sinh vien: 5
+Diem trung binh cao nhat: 8.75
+
+SINH VIEN CO DIEM TRUNG BINH CAO NHAT:
+SV02 - Tran Binh - Diem TB: 8.75
+SV05 - Hoang Ha - Diem TB: 8.75
